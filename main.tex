@@ -1,0 +1,282 @@
+%% abtex2-modelo-projeto-pesquisa.tex, v-1.9.7 laurocesar
+%% Copyright 2012-2018 by abnTeX2 group at http://www.abntex.net.br/
+%%
+%% This work may be distributed and/or modified under the
+%% conditions of the LaTeX Project Public License, either version 1.3
+%% of this license or (at your option) any later version.
+%% The latest version of this license is in
+%%   http://www.latex-project.org/lppl.txt
+%% and version 1.3 or later is part of all distributions of LaTeX
+%% version 2005/12/01 or later.
+%%
+%% This work has the LPPL maintenance status `maintained'.
+%%
+%% The Current Maintainer of this work is the abnTeX2 team, led
+%% by Lauro César Araujo. Further information are available on
+%% http://www.abntex.net.br/
+%%
+%% This work consists of the files abntex2-modelo-projeto-pesquisa.tex
+%% and abntex2-modelo-references.bib
+%%
+
+% ------------------------------------------------------------------------
+% ------------------------------------------------------------------------
+% abnTeX2: Modelo de Projeto de pesquisa em conformidade com
+% ABNT NBR 15287:2011 Informação e documentação - Projeto de pesquisa -
+% 
+% ------------------------------------------------------------------------
+% ------------------------------------------------------------------------
+
+%
+% ------------------------------------------------------------------------
+%               Feito com abntex2, pizza, cerveja
+%                       E MUITO ÓDIO.
+%      (╯°□°）╯︵ ┻━┻
+% Criado e mantido pelo LARCC
+% Atualização: Larissa Guder | 18.09.25
+% ------------------------------------------------------------------------
+
+
+
+\documentclass[
+	% -- opções da classe memoir --
+	12pt,				% tamanho da fonte
+	openright,			% capítulos começam em pág ímpar (insere página vazia caso preciso)
+	oneside,			% para impressão em recto e verso. Oposto a oneside
+    article,
+	a4paper,			% tamanho do papel.
+	% -- opções da classe abntex2 --
+	chapter=TITLE,		% títulos de capítulos convertidos em letras maiúsculas
+	section=TITLE,		% títulos de seções convertidos em letras maiúsculas
+	% subsection=TITLE,	% títulos de subseções convertidos em letras maiúsculas
+	%subsubsection=TITLE,% títulos de subsubseções convertidos em letras maiúsculas
+	% -- opções do pacote babel --
+	english,			% idioma adicional para hifenização
+	%french,				% idioma adicional para hifenização
+	%spanish,			% idioma adicional para hifenização
+	brazil,				% o último idioma é o principal do documento
+    % headheight=3cm,
+	]{abntex2}
+% \documentclass[article]{abntex2}
+
+% ---
+% PACOTES
+% ---
+
+% ---
+% Pacotes fundamentais
+% ---
+\usepackage[T1]{fontenc}		% Selecao de codigos de fonte.
+\usepackage[utf8]{inputenc}		% Codificacao do documento (conversão automática dos acentos)
+\usepackage{indentfirst}		% Indenta o primeiro parágrafo de cada seção.
+\usepackage{color}				% Controle das cores
+\usepackage{graphicx}			% Inclusão de gráficos
+\usepackage{microtype} 			% para melhorias de justificação
+\usepackage[absolute]{textpos}
+
+\RequirePackage{helvet}
+\renewcommand{\familydefault}{\sfdefault}  % O mais próximo que temos de arial
+\RequirePackage{blindtext}
+\usepackage{setrem}	
+% ---
+
+\usepackage[
+  a4paper,
+  includehead,
+  left=3cm,
+  right=2cm,
+  top=3cm,
+  bottom=2cm,
+  headheight=56.2118pt, % O seu valor exato
+  headsep=6pt
+]{geometry}
+% ---
+% Pacotes adicionais, usados apenas no âmbito do Modelo Canônico do abnteX2
+% ---
+\usepackage{lipsum}				% para geração de dummy text
+% ---
+
+% ---
+% Pacotes de citações
+% ---
+
+% \usepackage[brazilian,hyperpageref]{backref}	 % Paginas com as citações na bibl
+\usepackage[alf,abnt-emphasize=bf,abnt-etal-list=2,abnt-etal-cite=2,abnt-etal-text=2,abnt-repeated-title-omit=yes]{abntex2cite}	% Citações padrão ABNT
+
+% informações do PDF
+\makeatletter
+\hypersetup{
+     	%pagebackref=true,
+		pdftitle={\@title},
+		pdfauthor={\@author},
+    	pdfsubject={\imprimirpreambulo},
+	    pdfcreator={LaTeX with abnTeX2},
+		pdfkeywords={abnt}{latex}{abntex}{abntex2}{projeto de pesquisa},
+		colorlinks=true,       		% false: boxed links; true: colored links
+    	linkcolor=black,          	% color of internal links
+    	citecolor=black,        		% color of links to bibliography
+    	filecolor=black,      		% color of file links
+		urlcolor=black,
+		bookmarksdepth=4
+}
+\makeatother
+
+% --- INÍCIO DA CONFIGURAÇÃO DO CABEÇALHO COM IMAGEM ---
+
+% 1. Pacote necessário para incluir imagens
+\usepackage{graphicx} 
+\usepackage{fancyhdr}
+
+% 2. Ativa o estilo de página personalizado
+\pagestyle{fancy}
+\setlength{\headwidth}{\textwidth}
+
+% 3. Limpa completamente todas as configurações anteriores de cabeçalho e rodapé
+\fancyhf{}
+
+% 4. Define a imagem como o conteúdo do cabeçalho
+%    [L] -> Alinha à Esquerda. Você pode usar [C] para centro ou [R] para direita.
+%    [height=1.5cm] -> Ajusta a altura da imagem. MUDE ESSE VALOR conforme sua necessidade!
+% \setlength{\headheight}{56.18576pt}
+\fancyhead[C]{\includegraphics[width=\textwidth]{img/logo_saps.png}}
+
+% 5. Remove a linha horizontal do cabeçalho
+\renewcommand{\headrulewidth}{0pt}
+
+% 6. Garante que a primeira página de um capítulo também use este estilo (com a imagem e sem número)
+\fancypagestyle{plain}{%
+  \fancyhf{}%
+  \fancyhead[C]{\includegraphics[width=\textwidth]{img/logo_saps.png}}%
+  \renewcommand{\headrulewidth}{0pt}%
+}
+
+% --- FIM DA CONFIGURAÇÃO DO CABEÇALHO ---
+
+
+\begin{document}
+
+
+\selectlanguage{brazil}
+
+
+% ----------------------------------------------------------
+% ELEMENTOS TEXTUAIS
+% ----------------------------------------------------------
+\textual
+
+
+% ----------------------------------------------------------
+% ELEMENTOS TÍTULO
+% Não remova o \centering. Apenas modifique seu título
+% ----------------------------------------------------------
+\chapter* {\centering TÍTULO}
+
+
+\chapter*{RESUMO}
+{\ABNTEXfontereduzida\setlength{\parindent}{0cm}
+Parágrafo único, com entrada de 1,25cm, fonte Arial, tamanho 10pt., espaço simples entrelinhas e com no máximo 200 palavras.
+\\
+\\
+Palavras-chave, 3 a 5 separadas por ponto final.
+
+}
+
+% ---
+\section{INTRODUÇÃO}
+% ---
+
+Contextualizar a temática do estudo. Explicar a natureza do problema, justificativa e contribuição do informe científico. Definir claramente o/s objetivo/s da pesquisa, se eles estão alinhados com o problema da pesquisa.
+
+% ---
+\section{FUNDAMENTAÇÃO TEÓRICA}
+\label{sec-citacao}
+% ---
+Neste espaço deverá ser apresentada uma síntese da fundamentação teórica utilizada para o desenvolvimento da pesquisa original, pesquisa bibliográfica/ sistemática/ integrativa, prática profissional e relato de experiência justificando a relevância do estudo.
+
+\section{METODOLOGIA}
+O texto deverá descrever o tema central da pesquisa, a abordagem, os procedimentos e as técnicas utilizadas para o desenvolvimento do trabalho. Como foi realizada a análise dos dados e, se está de acordo com normas éticas de sua área de pesquisa ou curso.
+
+\section{APRESENTAÇÃO, ANÁLISE E DISCUSSÃO DOS RESULTADOS}
+Descrição dos resultados da pesquisa, contribuições que esta deixa para o campo científico e ou área de estudo. Este espaço é reservado para incluir tabelas, figuras e quadros conforme as normativas a seguir:
+
+Tabelas, Figuras e Quadros: Na parte superior da figura, tabela e quadro é destinado ao seu número e o título. O título deve apresentar a primeira letra maiúscula e a demais minúsculas. No interior destes deve-se usar fonte Arial, 10pt. No rodapé é destinado a fonte, conforme exemplos apresentados a seguir:
+Figuras podem ser criadas diretamente em \LaTeX,
+como o exemplo da \autoref{fig_circulo}.
+
+\begin{figure}[htb]
+    \centering
+    \caption{A espera}
+    \includegraphics[width=0.5\linewidth]{img/hehehe.png}
+    \label{fig_circulo}
+\end{figure}
+% ---
+% ---
+
+A \autoref{tab-nivinv} é um exemplo de tabela construída em
+\LaTeX.
+
+\begin{table}[htb]
+\ABNTEXfontereduzida
+\caption[Níveis de investigação]{Níveis de investigação.}
+\label{tab-nivinv}
+\begin{tabular}{p{2.6cm}|p{6.0cm}|p{2.25cm}|p{3.40cm}}
+  %\hline
+   \textbf{Nível de Investigação} & \textbf{Insumos}  & \textbf{Sistemas de Investigação}  & \textbf{Produtos}  \\
+    \hline
+    Meta-nível & Filosofia\index{filosofia} da Ciência  & Epistemologia &
+    Paradigma  \\
+    \hline
+    Nível do objeto & Paradigmas do metanível e evidências do nível inferior &
+    Ciência  & Teorias e modelos \\
+    \hline
+    Nível inferior & Modelos e métodos do nível do objeto e problemas do nível inferior & Prática & Solução de problemas  \\
+   % \hline
+\end{tabular}
+\legend{Fonte: \citeonline{van86}}
+\end{table}
+
+Já a \autoref{tabela-ibge} apresenta uma tabela criada conforme o padrão do
+\citeonline{ibge1993} requerido pelas normas da ABNT para documentos técnicos e
+acadêmicos.
+
+\begin{table}[htb]
+\IBGEtab{%
+  \caption{Um Exemplo de tabela alinhada que pode ser longa
+  ou curta, conforme padrão IBGE.}%
+  \label{tabela-ibge}
+}{%
+  \begin{tabular}{ccc}
+  \toprule
+   Nome & Nascimento & Documento \\
+  \midrule \midrule
+   Maria da Silva & 11/11/1111 & 111.111.111-11 \\
+  \midrule
+   João Souza & 11/11/2111 & 211.111.111-11 \\
+  \midrule
+   Laura Vicuña & 05/04/1891 & 3111.111.111-11 \\
+  \bottomrule
+\end{tabular}%
+}{%
+  \fonte{Produzido pelos autores.}%
+  }
+\end{table}
+
+
+\section{CONCLUSÃO}
+Essa seção está destinada à apresentação dos resultados, atendimento aos objetivos, bem como à conclusão da pesquisa.
+
+\phantompart
+
+% ----------------------------------------------------------
+% ELEMENTOS PÓS-TEXTUAIS
+% ----------------------------------------------------------
+\postextual
+
+% ----------------------------------------------------------
+% Referências bibliográficas
+% ----------------------------------------------------------
+
+\bibliography{bib/bibliography}
+
+
+\end{document}
